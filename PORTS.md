@@ -15,6 +15,7 @@ Catálogo dos repositórios públicos de portabilidade e compatibilidade de **Ca
 | [Mario 85 UWP](https://github.com/Cainareiss/port-uwp-nn-oficial-do-mario-85) | Port experimental para Xbox Dev Mode; o repositório registra desenvolvimento inicial. |
 | [Metroid: Samus Returns 2DS](https://github.com/Cainareiss/msr2ds) | Fork público do port nativo para PC. |
 | [RondoRecomp UWP](https://github.com/Cainareiss/RondoRecomp-UWP) | Frontend UWP experimental para Xbox Dev Mode. |
+| [Ryubox UWP (snapshot)](https://github.com/Cainareiss/ryubox-uwp-private) | Frontend/CoreHost D3D12 em snapshot de desenvolvimento. O GitHub atualmente mostra este repositório como público, apesar do nome incluir “private”. |
 | [Silent Hill Decomp PS5](https://github.com/Cainareiss/Silent-Hill-Decomp-PS5) | Fork de port baseado em decompilação para PS5 e outras plataformas; o README indica beta. |
 | [Super Metroid Rebirth Xbox](https://github.com/Cainareiss/SM-Rebirth-xbox-port) | Port experimental UWP para Xbox Dev Mode com DirectX 12. |
 | [SSF2T HD Remix UWP](https://github.com/Cainareiss/ssf2t-hd-remix-uwp) | Port experimental para Xbox Dev Mode. |
