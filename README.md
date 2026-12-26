@@ -31,14 +31,7 @@ Aqui compartilho projetos próprios, adaptações de software aberto e estudos d
 <details>
 <summary><strong>Ports, recompilações e consoles</strong></summary>
 
-O catálogo de ports, recompilações, emuladores e ferramentas está em **[PORTS.md](./PORTS.md)**. Ele reúne projetos públicos e registra quando cada trabalho é experimental ou está em andamento.
-
-Também exploro compatibilidade entre plataformas, integração com SDKs, empacotamento e diagnóstico de problemas de execução.
-
-- **[EmulationStation UWP](https://github.com/Cainareiss/EmulationStation-UWP-edition):** port experimental do projeto de Aloshi para UWP/Xbox, com interface em C++ e navegação por controle.
-- **[KH Days PS5](https://github.com/Cainareiss/KH-Days-PS5):** adaptação experimental do [khdays-port](https://github.com/Yokimitsuro/khdays-port), envolvendo vídeo, áudio e controles no PS5.
-
-O estado de cada adaptação e os créditos dos projetos originais estão documentados nos respectivos repositórios.
+O catálogo de ports, recompilações, emuladores e ferramentas está em **[PORTS.md](./PORTS.md)**. Ele reúne projetos públicos e indica quando cada trabalho é experimental ou está em andamento.
 
 </details>
 
