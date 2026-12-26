@@ -41,9 +41,9 @@ Catálogo dos repositórios públicos de portabilidade e compatibilidade de **Ca
 | [PS1 BIN/CUE to IMG](https://github.com/Cainareiss/ps1_bin-cue-to-img) | Ferramenta de conversão de imagens de disco PS1. |
 | [PS5 MihawkOS](https://github.com/Cainareiss/PS5_MihawkOS) | Fork de um projeto homebrew de compatibilidade Windows para PS5. |
 
-## Sobre o LEGO Dimensions Recomp
+## LEGO Dimensions Recomp UWP
 
-O trabalho experimental do LEGO Dimensions Recomp continua local e ainda não tem um repositório público próprio. Nenhuma ROM, ISO, dado de jogo, certificado ou pacote de instalação está hospedado nesta página.
+O código-fonte experimental do port está publicado em [Cainareiss/lego-dimensions-xbox-uwp-port](https://github.com/Cainareiss/lego-dimensions-xbox-uwp-port). O repositório identifica a árvore como um snapshot local v53; o funcionamento completo no Xbox ainda não foi validado. Ele não inclui ROM, ISO, dados extraídos, atualização do jogo, certificados ou pacotes de instalação.
 
 ## Aviso
 
