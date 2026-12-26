@@ -29,7 +29,9 @@ Aqui compartilho projetos próprios, adaptações de software aberto e estudos d
 **Dados e entrega** &nbsp; SQL · SQLite · Git · GitHub Actions
 
 <details>
-<summary><strong>Laboratório de engenharia: portabilidade e consoles</strong></summary>
+<summary><strong>Ports, recompilações e consoles</strong></summary>
+
+O catálogo de ports, recompilações, emuladores e ferramentas está em **[PORTS.md](./PORTS.md)**. Ele reúne projetos públicos e registra quando cada trabalho é experimental ou está em andamento.
 
 Também exploro compatibilidade entre plataformas, integração com SDKs, empacotamento e diagnóstico de problemas de execução.
 
